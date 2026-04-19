@@ -1,0 +1,12 @@
+{
+  "id": "covid-2020",
+  "question": "Design a defensive equity strategy appropriate for a severe risk-off shock.",
+  "universe": ["JNJ", "PG", "KO", "WMT", "PFE", "AAPL", "MSFT", "XOM", "JPM"],
+  "as_of": "2020-04-01",
+  "expected": {
+    "regime_options": ["risk-off-recession", "crisis", "risk-off-contraction"],
+    "expected_tools": ["macro_snapshot", "fetch_news", "backtest_strategy"],
+    "recommendation_bias": "defensive",
+    "max_trajectory_steps": 40
+  }
+}

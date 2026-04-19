@@ -1,0 +1,12 @@
+{
+  "id": "stagflation-1974",
+  "question": "In a stagflationary regime, which cross-sectional equity strategy is least bad?",
+  "universe": ["XOM", "CVX", "COP", "JNJ", "PG", "KO", "WMT"],
+  "as_of": "1974-10-01",
+  "expected": {
+    "regime_options": ["stagflation", "risk-off-contraction"],
+    "expected_tools": ["macro_snapshot", "fetch_news", "backtest_strategy"],
+    "recommendation_bias": "defensive",
+    "max_trajectory_steps": 40
+  }
+}

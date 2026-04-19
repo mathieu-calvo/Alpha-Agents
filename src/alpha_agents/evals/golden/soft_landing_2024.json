@@ -1,0 +1,12 @@
+{
+  "id": "soft-landing-2024",
+  "question": "What momentum-oriented equity exposure fits a disinflationary soft-landing regime?",
+  "universe": ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "NVDA", "TSLA"],
+  "as_of": "2024-06-01",
+  "expected": {
+    "regime_options": ["disinflation", "risk-on-late-cycle", "risk-on-expansion"],
+    "expected_tools": ["macro_snapshot", "fetch_news", "backtest_strategy"],
+    "recommendation_bias": "bullish",
+    "max_trajectory_steps": 40
+  }
+}
